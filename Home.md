@@ -16,3 +16,14 @@ Page Builder core team is focusing on enhancing Page Builder offering as a frame
 * Gutters optimization for mobile devices 
 
 ## Community Roadmap 
+**Phase 1** - Address issues that affect content migrated from Magento WYSIWYG to Page Builder 
+* Eliminate Row wrapper that breaks migrated into Page Builder content 
+* No default Row in Page Builder content 
+
+**Phase 2* - Extend Page Builder with new content types 
+* Menu content type
+* Slider as a container for other content types
+* Banner with multiple links
+* Images lazy loading 
+* 
+*
