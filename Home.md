@@ -20,7 +20,7 @@ Page Builder core team is focusing on enhancing Page Builder offering as a frame
 * Eliminate Row wrapper that breaks migrated into Page Builder content 
 * No default Row in Page Builder content 
 
-**Phase 2* - Extend Page Builder with new content types 
+**Phase 2** - Extend Page Builder with new content types 
 * Menu content type
 * Slider as a container for other content types
 * Banner with multiple links
