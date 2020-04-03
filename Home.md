@@ -16,6 +16,7 @@ Page Builder core team is focusing on enhancing Page Builder offering as a frame
 * Gutters optimization for mobile devices 
 
 ## Community Roadmap 
+Community can help with addressing the most critical issues that complicate Page Builder adoption and increase number of content types available out of the box.
 **Phase 1** - Address issues that affect content migrated from Magento WYSIWYG to Page Builder 
 * Eliminate Row wrapper that breaks migrated into Page Builder content 
 * No default Row in Page Builder content 
