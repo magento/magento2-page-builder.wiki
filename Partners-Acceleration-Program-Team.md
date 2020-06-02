@@ -7,7 +7,6 @@ Welcome to the ****Magento 2 Page Builder Partner Acceleration Program**** team 
 
 **Docs**: [Bruce Denham](https://github.com/bdenham)
 
-
 ## Repository
 **Checkout these repositories to get the code**:
 * Page Builder: https://github.com/magento/magento2-page-builder
@@ -21,6 +20,9 @@ https://github.com/magento/magento2-page-builder/projects/2?card_filter_query=la
 
 ## Github PR Dashboard
 https://github.com/magento/magento2-page-builder/projects/3?card_filter_query=label%3A%22partners+acceleration+program%22
+
+## Development Process
+![Partners program workflow overview](https://user-images.githubusercontent.com/18548994/83539603-da35fe80-a4bc-11ea-87f5-08693c444be0.png)
 
 ## Useful Links
 * [Magento Definition of Done](https://devdocs.magento.com/guides/v2.3/contributor-guide/contributing_dod.html)
