@@ -1,5 +1,11 @@
 Welcome to the ****Magento 2 Page Builder Partner Acceleration Program**** team page!
 
+## Members
+**Lead**: [Oleksandr Miroshnichenko](https://github.com/omiroshnichenko)
+**Developers**: [Matt Walters](https://github.com/bluemwhitew), [Hanna Hnida](https://github.com/hannahnida)
+**Docs**: [Bruce Denham](https://github.com/bdenham)
+
+
 ## Repository
 **Checkout these repositories to get the code**:
 * Page Builder: https://github.com/magento/magento2-page-builder
