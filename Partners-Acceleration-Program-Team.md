@@ -1,0 +1,29 @@
+Welcome to the ****Magento 2 Page Builder Partner Acceleration Program**** team page!
+
+## Repository
+**Checkout these repositories to get the code**:
+* Page Builder: https://github.com/magento/magento2-page-builder
+* Page Builder EE: https://github.com/magento/magento2-page-builder-ee
+* CE: https://github.com/magento/magento2
+* EE: https://github.com/magento/partners-magento2ee
+* B2B: https://github.com/magento/partners-magento2b2b
+
+### Github Team Board
+https://github.com/magento/magento2-page-builder/projects/2?card_filter_query=label%3A%22partners+acceleration+program%22
+
+### Github PR Dashboard
+https://github.com/magento/magento2-page-builder/projects/3?card_filter_query=label%3A%22partners+acceleration+program%22
+
+## USEFUL LINKS
+* [Magento Definition of Done](https://devdocs.magento.com/guides/v2.3/contributor-guide/contributing_dod.html)
+* [Backward Compatibility Development Guide](http://devdocs.magento.com/guides/v2.3/contributor-guide/backward-compatible-development/index.html)
+* [Working with commits](https://github.com/magento/magento2/wiki/Working-with-commits)
+* [Contributor's Guide](http://devdocs.magento.com/guides/v2.2/contributor-guide/contributing.html)
+* [Magento 2 Developer Documentation](http://devdocs.magento.com/)
+* [Magento 2 Technical Guidelines](http://devdocs.magento.com/guides/v2.3/coding-standards/technical-guidelines/technical-guidelines.html)
+* [Magento 2 Page Builder Guide](https://devdocs.magento.com/page-builder/docs/index.html)
+* [Magento 2 Page Builder User Guide](https://docs.magento.com/user-guide/cms/page-builder.html)
+* [Magento 2 Page Builder Examples](https://github.com/magento-devdocs/pagebuilder-examples)
+* [Magento 2 Page Builder Conten Type Example](https://github.com/magento-devdocs/PageBuilderQuote)
+* [Magento 2 Page Builder Scaffolding Tool](https://github.com/magento-devdocs/pbmodules)
+* [Magento 2 Page Builder + PWA Videos](https://github.com/magento-devdocs/pbmodules)
