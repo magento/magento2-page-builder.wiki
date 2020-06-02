@@ -8,13 +8,13 @@ Welcome to the ****Magento 2 Page Builder Partner Acceleration Program**** team 
 * EE: https://github.com/magento/partners-magento2ee
 * B2B: https://github.com/magento/partners-magento2b2b
 
-### Github Team Board
+## Github Team Board
 https://github.com/magento/magento2-page-builder/projects/2?card_filter_query=label%3A%22partners+acceleration+program%22
 
-### Github PR Dashboard
+## Github PR Dashboard
 https://github.com/magento/magento2-page-builder/projects/3?card_filter_query=label%3A%22partners+acceleration+program%22
 
-### Useful Links
+## Useful Links
 * [Magento Definition of Done](https://devdocs.magento.com/guides/v2.3/contributor-guide/contributing_dod.html)
 * [Backward Compatibility Development Guide](http://devdocs.magento.com/guides/v2.3/contributor-guide/backward-compatible-development/index.html)
 * [Working with commits](https://github.com/magento/magento2/wiki/Working-with-commits)
