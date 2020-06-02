@@ -14,7 +14,7 @@ https://github.com/magento/magento2-page-builder/projects/2?card_filter_query=la
 ### Github PR Dashboard
 https://github.com/magento/magento2-page-builder/projects/3?card_filter_query=label%3A%22partners+acceleration+program%22
 
-## USEFUL LINKS
+### Useful Links
 * [Magento Definition of Done](https://devdocs.magento.com/guides/v2.3/contributor-guide/contributing_dod.html)
 * [Backward Compatibility Development Guide](http://devdocs.magento.com/guides/v2.3/contributor-guide/backward-compatible-development/index.html)
 * [Working with commits](https://github.com/magento/magento2/wiki/Working-with-commits)
