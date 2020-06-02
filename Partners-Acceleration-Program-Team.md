@@ -7,6 +7,10 @@ Welcome to the ****Magento 2 Page Builder Partner Acceleration Program**** team 
 
 **Docs**: [Bruce Denham](https://github.com/bdenham)
 
+**Product Owner**: [Olena Tkacheva](https://github.com/tkacheva)
+
+**UX Designer**: [Eugene Bannykh](https://github.com/belbiy)
+
 ## Repository
 **Checkout these repositories to get the code**:
 * Page Builder: https://github.com/magento/magento2-page-builder
