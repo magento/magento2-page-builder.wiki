@@ -9,7 +9,7 @@ Welcome to the ****Magento 2 Page Builder Partner Acceleration Program**** team 
 
 **Product Owner**: [Olena Tkacheva](https://github.com/tkacheva)
 
-**UX Designer**: [Eugene Bannykh](https://github.com/belbiy)
+**UX Designers**: [Eugene Bannykh](https://github.com/belbiy), [Nitzan Klamer](http://github.com/nklamer)
 
 ## Repository
 **Checkout these repositories to get the code**:
