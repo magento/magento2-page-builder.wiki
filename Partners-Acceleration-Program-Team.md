@@ -41,6 +41,6 @@ https://github.com/magento/magento2-page-builder/projects/3?card_filter_query=la
 * [Magento 2 Page Builder Conten Type Example](https://github.com/magento-devdocs/PageBuilderQuote)
 * [Magento 2 Page Builder Scaffolding Tool](https://github.com/magento-devdocs/pbmodules)
 * Magento 2 Page Builder + PWA Videos:
-  * [Understand the Purpose](https://video.tv.adobe.com/v/31598)
-  * [Understand the Parts](https://video.tv.adobe.com/v/31597t1)
-  * [How It Works](https://video.tv.adobe.com/v/31596t1)
+  * [Understand the Purpose](https://video.tv.adobe.com/v/31598/?quality=12)
+  * [Understand the Parts](https://video.tv.adobe.com/v/31597t1/?quality=12)
+  * [How It Works](https://video.tv.adobe.com/v/31596t1/?quality=12)
