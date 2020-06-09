@@ -28,6 +28,10 @@ https://github.com/magento/magento2-page-builder/projects/3?card_filter_query=la
 ## Development Process
 ![Partners program workflow overview](https://user-images.githubusercontent.com/18548994/83539603-da35fe80-a4bc-11ea-87f5-08693c444be0.png)
 
+## Documentation Process
+In progress
+ 
+
 ## Useful Links
 * [Magento Definition of Done](https://devdocs.magento.com/guides/v2.3/contributor-guide/contributing_dod.html)
 * [Backward Compatibility Development Guide](http://devdocs.magento.com/guides/v2.3/contributor-guide/backward-compatible-development/index.html)
