@@ -3,7 +3,7 @@ Welcome to the ****Magento 2 Page Builder Partner Acceleration Program**** team 
 ## Members
 **Lead**: [Oleksandr Miroshnichenko](https://github.com/omiroshnichenko)
 
-**Developers**: [Matt Walters](https://github.com/bluemwhitew), [Hanna Hnida](https://github.com/hannahnida)
+**Developers**: [Matt Walters](https://github.com/bluemwhitew), [Hanna Hnida](https://github.com/hannahnida), [Artyom Kozinets](https://github.com/artKozinets), [Lukasz Borowiec](https://github.com/lbvaimo)
 
 **Docs**: [Bruce Denham](https://github.com/bdenham)
 
