@@ -31,7 +31,9 @@
 * Same object name as file name
 
 ## MFTF Wiki Screenshots
-
+![David's Notes](https://user-images.githubusercontent.com/34613713/85888085-84e4c880-b7ae-11ea-890d-11f98f81a646.png)
+![Alex's Notes](https://user-images.githubusercontent.com/34613713/85888081-81514180-b7ae-11ea-989a-e91e2184c232.png)
+![Alex's Notes 2](https://user-images.githubusercontent.com/34613713/85887984-57981a80-b7ae-11ea-92ae-791773d89d9a.png)
 
 ## Resources
 * [MFTF BIC Policy](https://github.com/magento/architecture/blob/master/design-documents/testing/functional/versioning-and-backward-compatibility-policy.md)
