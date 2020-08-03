@@ -19,9 +19,9 @@ Page Builder core team is focusing on enhancing Page Builder offering as a frame
 
 
 **Phase 2** - Content Preview on desktop and mobile devices  
-* Columns layout optimization for mobile devices 
-* Columns presets 
-* Gutters optimization for mobile devices 
+* Content preview on different viewports with all storefront styles applied before saving changes
+* Saving unpublished changes as draft 
+* Share link to draft page with colleagues to get approval
 
 ## Community Roadmap 
 Community can help with addressing the most critical issues that complicate Page Builder adoption and increase number of content types available out of the box.
