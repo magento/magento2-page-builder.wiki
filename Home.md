@@ -13,7 +13,7 @@ Page Builder core team is focusing on enhancing Page Builder offering as a frame
 
 **Phase 1** - Layout Optimization for Mobile Devices 
 1. [Full Screen only Page Builder mode](https://github.com/magento/magento2-page-builder/milestone/1): discontinue Page Builder editing inside the Admin Panel forms
-2. New Application Frame for Page Builder: update Page Builder application frame to accommodate authoring for mobile experience
+2. [New Application Frame for Page Builder](https://github.com/magento/magento2-page-builder/milestone/2): update Page Builder application frame to accommodate authoring for mobile experience
 3. Columns layout optimization: enable new content layout options that required for mobile authoring
 4. Column grid layout optimization for different viewports:allow business user to switch between viewports an adjust layout for each viewport separately 
 
