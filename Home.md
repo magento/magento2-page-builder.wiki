@@ -8,10 +8,6 @@ Following Page Builder tutorials will help you learn how to use new Page Builder
 * Tutorial 3: [Catalog Content](https://docs.magento.com/m2/ee/user_guide/cms/page-builder-tutorial3-catalog-content.html)
 
 
-
-
-
-
 # Mobile Optimization
 ## Layout Optimization for Mobile Devices 
 
