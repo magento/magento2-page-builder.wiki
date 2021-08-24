@@ -7,31 +7,39 @@ Following Page Builder tutorials will help you learn how to use new Page Builder
 * Tutorial 2: [Blocks](https://docs.magento.com/m2/ee/user_guide/cms/page-builder-tutorial2-blocks.html)
 * Tutorial 3: [Catalog Content](https://docs.magento.com/m2/ee/user_guide/cms/page-builder-tutorial3-catalog-content.html)
 
-# Roadmap
-## Core Team Roadmap
-Page Builder core team is focusing on enhancing Page Builder offering as a framework and building a strong ground base for extending it with new content types:
-
-**Phase 1** - Layout Optimization for Mobile Devices 
-1. ![](https://commons.wikimedia.org/wiki/File:Check_green_icon.svg)[Full Screen only Page Builder mode](https://github.com/magento/magento2-page-builder/milestone/1): discontinue Page Builder editing inside the Admin Panel forms
-2. [New Application Frame for Page Builder](https://github.com/magento/magento2-page-builder/milestone/2): update Page Builder application frame to accommodate authoring for mobile experience
-3. [Columns layout optimization](https://github.com/magento/magento2-page-builder/milestone/3): enable new content layout options that required for mobile authoring
-4. Column grid layout optimization for different viewports:allow business user to switch between viewports an adjust layout for each viewport separately 
 
 
-**Phase 2** - Content Preview on desktop and mobile devices  
+
+
+
+# Mobile Optimization
+## Layout Optimization for Mobile Devices 
+
+1. ✅ [New Application Frame for Page Builder](https://github.com/magento/magento2-page-builder/milestone/2): update Page Builder application frame to accommodate authoring for mobile experience
+2. 🔄🔜 [Columns layout optimization](https://github.com/magento/magento2-page-builder/milestone/3): enable new content layout options that required for mobile authoring
+3. Column grid layout optimization for different viewports: allow business user to switch between viewports an adjust layout for each viewport separately 
+4. Column layout presets: deliver the most popular columns layout combinations for the business user to apply the changes in one click
+5. Content optimization for different viewports: enable business user to optimize certain aspects Page Builder content types for different viewports to achieve the best experience across them  
+
+## Content Preview on desktop and mobile devices  
 * Content preview on different viewports with all storefront styles applied before saving changes
 * Saving unpublished changes as draft 
 * Share link to draft page with colleagues to get approval
 
-## Community Roadmap 
-Community can help with addressing the most critical issues that complicate Page Builder adoption and increase number of content types available out of the box.
 
-**Phase 1** - Address issues that affect content migrated from Magento WYSIWYG to Page Builder 
-* Eliminate Row wrapper that breaks migrated into Page Builder content 
-* No default Row in Page Builder content 
-
-**Phase 2** - Extend Page Builder with new content types 
-* Menu content type
+# Framework & Advanced Editing
+## Framework
+* Images lazy loading 
+* Undo button
+## Advance Editing 
+* New layouts with CSS Grid (replacing FlexBox)
+* New background options (Zoom in/out, gradient)
 * Slider as a container for other content types
 * Banner with multiple links
-* Images lazy loading 
+# New Content Types
+## Shoppable Content
+* Hotspots on images 
+* Look books
+## Menu content type
+
+
